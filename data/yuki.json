@@ -6,66 +6,6 @@
   "lon": 130.894973,
   "readings": [
     {
-      "time": "2026-11-01T08:53:54.744405+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 16.4,
-        "precip_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 3.6
-      }
-    },
-    {
-      "time": "2026-11-01T18:57:15.358565+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 15.8,
-        "precip_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 5.4
-      }
-    },
-    {
-      "time": "2026-11-02T09:06:49.402332+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 17.2,
-        "precip_mm": 0.1,
-        "weather_code": 51,
-        "wind_speed_ms": 5.1
-      }
-    },
-    {
-      "time": "2026-11-02T19:25:00.724742+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 14.4,
-        "precip_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 4.4
-      }
-    },
-    {
       "time": "2026-11-03T11:44:12.626029+09:00",
       "water_level_m": null,
       "storage_rate_pct": null,
@@ -753,6 +693,21 @@
         "precip_mm": 0.0,
         "weather_code": 0,
         "wind_speed_ms": 10.0
+      }
+    },
+    {
+      "time": "2026-12-03T01:31:48.871982+09:00",
+      "water_level_m": null,
+      "storage_rate_pct": null,
+      "storage_volume_1000m3": null,
+      "inflow_m3s": null,
+      "outflow_m3s": null,
+      "rainfall_mm": null,
+      "weather": {
+        "temp_c": 16.3,
+        "precip_mm": 0.0,
+        "weather_code": 1,
+        "wind_speed_ms": 6.2
       }
     }
   ]

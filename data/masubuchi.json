@@ -6,81 +6,6 @@
   "lon": 130.83907,
   "readings": [
     {
-      "time": "2026-11-11T01:43:13.202332+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 10.9,
-        "precip_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 5.9
-      }
-    },
-    {
-      "time": "2026-11-11T09:58:21.604939+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 14.7,
-        "precip_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 2.9
-      }
-    },
-    {
-      "time": "2026-11-11T19:08:22.896153+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 12.1,
-        "precip_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 4.3
-      }
-    },
-    {
-      "time": "2026-11-12T11:05:12.473076+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 17.1,
-        "precip_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 5.1
-      }
-    },
-    {
-      "time": "2026-11-12T19:31:57.143273+09:00",
-      "water_level_m": null,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 13.8,
-        "precip_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 5.6
-      }
-    },
-    {
       "time": "2026-11-14T18:42:20.522838+09:00",
       "water_level_m": null,
       "storage_rate_pct": null,
@@ -648,6 +573,21 @@
         "precip_mm": 0.13,
         "weather_code": 53,
         "wind_speed_ms": 2.7
+      }
+    },
+    {
+      "time": "2026-12-12T19:00:00+09:00",
+      "water_level_m": 153.7,
+      "storage_rate_pct": null,
+      "storage_volume_1000m3": null,
+      "inflow_m3s": 0.7,
+      "outflow_m3s": 0.33,
+      "rainfall_mm": null,
+      "weather": {
+        "temp_c": 8.2,
+        "precip_mm": 0.0,
+        "weather_code": 0,
+        "wind_speed_ms": 6.1
       }
     }
   ]

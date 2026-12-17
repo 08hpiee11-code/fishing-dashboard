@@ -709,6 +709,21 @@
         "weather_code": 51,
         "wind_speed_ms": 9.3
       }
+    },
+    {
+      "time": "2026-12-17T09:30:00+09:00",
+      "water_level_m": 263.81,
+      "storage_rate_pct": 80.8,
+      "storage_volume_1000m3": null,
+      "inflow_m3s": 20.59,
+      "outflow_m3s": 0.0,
+      "rainfall_mm": null,
+      "weather": {
+        "temp_c": 12.0,
+        "precip_mm": 0.0,
+        "weather_code": 3,
+        "wind_speed_ms": 11.9
+      }
     }
   ]
 }

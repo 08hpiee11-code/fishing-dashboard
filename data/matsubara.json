@@ -759,6 +759,21 @@
         "weather_code": 51,
         "wind_speed_ms": 7.9
       }
+    },
+    {
+      "time": "2026-12-21T09:04:21.450183+09:00",
+      "water_level_m": null,
+      "storage_rate_pct": null,
+      "storage_volume_1000m3": null,
+      "inflow_m3s": null,
+      "outflow_m3s": null,
+      "rainfall_mm": null,
+      "weather": {
+        "temp_c": 6.1,
+        "precip_mm": 0.05,
+        "weather_code": 51,
+        "wind_speed_ms": 5.4
+      }
     }
   ],
   "boat_baseline_m": 240

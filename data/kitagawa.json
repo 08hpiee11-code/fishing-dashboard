@@ -6,21 +6,6 @@
   "lon": 131.6078639,
   "readings": [
     {
-      "time": "2026-11-26T11:20:00+09:00",
-      "water_level_m": 141.87,
-      "storage_rate_pct": null,
-      "storage_volume_1000m3": null,
-      "inflow_m3s": null,
-      "outflow_m3s": null,
-      "rainfall_mm": null,
-      "weather": {
-        "temp_c": 13.5,
-        "precip_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 4.7
-      }
-    },
-    {
       "time": "2026-11-27T03:40:00+09:00",
       "water_level_m": 141.09,
       "storage_rate_pct": null,
@@ -754,6 +739,21 @@
       "outflow_m3s": null,
       "rainfall_mm": null,
       "weather": null
+    },
+    {
+      "time": "2026-12-26T18:10:00+09:00",
+      "water_level_m": 149.62,
+      "storage_rate_pct": null,
+      "storage_volume_1000m3": null,
+      "inflow_m3s": null,
+      "outflow_m3s": null,
+      "rainfall_mm": null,
+      "weather": {
+        "temp_c": 0.8,
+        "precip_mm": 0.0,
+        "weather_code": 0,
+        "wind_speed_ms": 12.6
+      }
     }
   ],
   "boat_baseline_m": 148.5

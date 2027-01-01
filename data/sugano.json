@@ -774,6 +774,21 @@
       "outflow_m3s": 0.0,
       "rainfall_mm": null,
       "weather": null
+    },
+    {
+      "time": "2027-01-01T09:30:00+09:00",
+      "water_level_m": 266.58,
+      "storage_rate_pct": 89.9,
+      "storage_volume_1000m3": null,
+      "inflow_m3s": 7.78,
+      "outflow_m3s": 0.0,
+      "rainfall_mm": null,
+      "weather": {
+        "temp_c": -1.4,
+        "precip_mm": 0.0,
+        "weather_code": 2,
+        "wind_speed_ms": 16.9
+      }
     }
   ]
 }
